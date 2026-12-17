@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Where to Go Next: A Simple Travel Guide</title>
+
+  <!-- This line connects the page to my stylesheet -->
+  <link rel="stylesheet" href="travel.css">
+</head>
+<body>
+
+  <!-- DIV 1: the top banner -->
+  <div class="header" id="top">
+    <h1>Where to Go Next</h1>
+    <p>Three trips worth taking, and how to do each one right.</p>
+  </div>
+
+  <!-- DIV 2: the menu. Links starting with # jump to a spot on this page -->
+  <div class="menu">
+    <a href="#rio">Rio</a>
+    <a href="#rome">Rome</a>
+    <a href="#moab">Moab</a>
+    <a href="#plan">Plan It</a>
+    <a href="#video">Video</a>
+    <a href="#data">Data</a>
+    <a href="app.html">My Web App</a>
+    <a href="index.html">Professional Site</a>
+  </div>
+
+  <!-- DIV 3: holds all the main content in the center -->
+  <div class="content">
+
+    <!-- Each place is its own div with the class "place" -->
+    <div class="place" id="rio">
+      <h2>Rio de Janeiro, Brazil</h2>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg/960px-Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg" alt="Sunset over Rio de Janeiro seen from Sugarloaf Mountain">
+      <p class="credit">Photo: Wilfredo Rodríguez, Wikimedia Commons, CC0</p>
+      <p>Mountains, jungle and beach all inside one city. Ride the cable car up Sugarloaf about an hour before sunset and stay until the city lights come on.</p>
+      <p class="tip"><strong>Best for:</strong> beaches, hikes with a view, and great food.</p>
+    </div>
+
+    <div class="place" id="rome">
+      <h2>Rome, Italy</h2>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg/960px-Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg" alt="The Colosseum in Rome lit up at night">
+      <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg">Anil Öztas</a>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+      <p>Almost two thousand years of history, and you can see most of it on foot. Book the Colosseum ahead of time, then spend the evening eating your way through Trastevere.</p>
+      <p class="tip"><strong>Best for:</strong> history, food, and walking with no plan.</p>
+    </div>
+
+    <div class="place" id="moab">
+      <h2>Moab, Utah</h2>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Delicatearch.png/960px-Delicatearch.png" alt="Delicate Arch glowing orange in the evening light">
+      <p class="credit">Photo: National Park Service, public domain</p>
+      <p>You do not need a passport for a world class trip. Hike about three miles round trip to Delicate Arch and watch the rock turn orange at the end of the day.</p>
+      <p class="tip"><strong>Best for:</strong> road trips, camping, and a tight budget.</p>
+    </div>
+
+    <!-- An ordered list (ol) with unordered lists (ul) inside it -->
+    <div class="box" id="plan">
+      <h2>How to Plan Any Trip</h2>
+      <ol>
+        <li>Pick the place
+          <ul>
+            <li>Choose one main thing you want to do there</li>
+            <li>Check the weather for the month you can go</li>
+          </ul>
+        </li>
+        <li>Lock in the big costs
+          <ul>
+            <li>Compare flights on a few different days</li>
+            <li>Stay close to what you came to see</li>
+          </ul>
+        </li>
+        <li>Leave some room
+          <ul>
+            <li>Plan one big thing a day</li>
+            <li>Keep one day completely open</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <!-- An iframe is a window that shows another website inside this one -->
+    <div class="box" id="video">
+      <h2>Watch Before You Go</h2>
+      <p>Rick Steves walks through the quieter side of Rome.</p>
+      <iframe class="video" src="https://www.youtube.com/embed/OhBQ2j9RIO4" title="Rome: Back Street Riches by Rick Steves" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="box" id="data">
+      <h2>Where the World Spends Its Travel Money</h2>
+      <p>Pick a region or drag the year slider to change the graph. The data covers 2001 to 2012.</p>
+      <iframe class="tableau" src="https://public.tableau.com/views/WorldIndicators_713/Tourism?:showVizHome=no&amp;:embed=true" title="Tableau graph of tourism income by region"></iframe>
+      <p class="credit">Graph: <a href="https://public.tableau.com/app/profile/rudrendu.paul/viz/WorldIndicators_713/Tourism">World Tourism by Rudrendu Paul</a> on Tableau Public</p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <a href="#top">Back to top</a>
+    <a href="index.html">Back to my professional site</a>
+  </div>
+
+</body>
+</html>
